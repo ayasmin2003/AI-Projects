@@ -1,3 +1,5 @@
+# Note: See the application
+
 # Smart Health & Wellness Assistant — Question-Specific Edition
 A local browser-based chatbot using real local neural model inference, semantic RAG, response validation, personal data retrieval, and quality monitoring.
 
