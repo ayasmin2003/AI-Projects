@@ -1,3 +1,5 @@
+# Note: See the Application
+
 # AI Data Quality Monitoring System
 
 A local Windows desktop learning project. Python 3.13, Tkinter, PostgreSQL, Pandas and scikit-learn Isolation Forest. No cloud AI or API key needed.
